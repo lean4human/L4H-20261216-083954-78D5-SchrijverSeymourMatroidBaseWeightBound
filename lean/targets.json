@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-083954-78D5-SchrijverSeymourMatroidBaseWeightBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5db10ab52e08bbb2e18a58c48d27cdfca746b600d16a8b1e26083201797a1ece",
+      "source": {
+        "revision": "ba6616940ca14cc4df5be4841a34c71c43e70d14",
+        "path": "README.md",
+        "sha256": "48ad3052e3736fc0917c8f0555d1c625a183790c2caa9ab63c57dc5c031c90f1",
+        "authors": [
+          "Alexander Schrijver",
+          "Paul D. Seymour"
+        ],
+        "locator": "Open Problem Garden, node 369, Conjecture, base weights",
+        "prior_credit": "Alexander Schrijver and Paul D. Seymour proposed the nonzero-period alternative in Conjecture 4.2. DeVos, Goddyn and Mohar state the stabilizer form as Conjecture 1.13."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a finite matroid $M$ weighted in an abelian group $G$, let $S$ be its set of base weight sums and $H$ its full translation stabilizer. Is $|S|\\ge |H|(1-r(M)+\\sum_{Q\\in G/H}r(w^{-1}(Q)))$?",
+          "title": "The Schrijver–Seymour conjecture on matroid base weights",
+          "value": "How many different sums must the bases realize after accounting for all translation periods?"
+        },
+        "zh": {
+          "statement": "对取值于阿贝尔群 $G$ 的有限加权拟阵 $M$，令 $S$ 为所有基的权和组成的集合，$H$ 为其全体平移周期构成的子群。是否恒有 $|S|\\ge |H|(1-r(M)+\\sum_{Q\\in G/H}r(w^{-1}(Q)))$？",
+          "title": "拟阵基权和的 Schrijver–Seymour 猜想",
+          "value": "考虑全部平移周期后，各个基至少能产生多少种不同的权和？"
+        }
+      }
+    }
+  }
 }

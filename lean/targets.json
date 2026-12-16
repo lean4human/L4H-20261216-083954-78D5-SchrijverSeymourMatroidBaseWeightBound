@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "5db10ab52e08bbb2e18a58c48d27cdfca746b600d16a8b1e26083201797a1ece",
-      "source": {
-        "revision": "ba6616940ca14cc4df5be4841a34c71c43e70d14",
-        "path": "README.md",
-        "sha256": "48ad3052e3736fc0917c8f0555d1c625a183790c2caa9ab63c57dc5c031c90f1",
-        "authors": [
-          "Alexander Schrijver",
-          "Paul D. Seymour"
-        ],
-        "locator": "Open Problem Garden, node 369, Conjecture, base weights",
-        "prior_credit": "Alexander Schrijver and Paul D. Seymour proposed the nonzero-period alternative in Conjecture 4.2. DeVos, Goddyn and Mohar state the stabilizer form as Conjecture 1.13."
-      },
       "reading": {
         "en": {
           "statement": "For a finite matroid $M$ weighted in an abelian group $G$, let $S$ be its set of base weight sums and $H$ its full translation stabilizer. Is $|S|\\ge |H|(1-r(M)+\\sum_{Q\\in G/H}r(w^{-1}(Q)))$?",
@@ -36,7 +23,44 @@
           "title": "拟阵基权和的 Schrijver–Seymour 猜想",
           "value": "考虑全部平移周期后，各个基至少能产生多少种不同的权和？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty base has weight zero. At rank zero both sides equal one.",
+        "correspondence": {
+          "conclusion": "Sum ranks over the occupied quotient values, add one and subtract the rank, then multiply by the stabilizer size.",
+          "correspondence": "Map the weights into the quotient by all periods. The image of the base sums has no nonzero period since any lift would preserve the original set. Each fiber of the projection on the sumset has the stabilizer size. Apply the original disjunction in this quotient and multiply the resulting bound by that size. Conversely, with no nonzero period the quotient map is injective and the fiber ranks are unchanged.",
+          "definitions": "The full stabilizer is defined by a biconditional at every point. It is finite by evaluating translations on a fixed sum. The sumset is finite and nonempty since a finite matroid has a base.",
+          "hypotheses": "Every finite ground set can be relabeled by a finite ordinal and the ground set is required to be the entire type.",
+          "reviewer": "site-review-L__xCPcU-YMePo-874FgiuCPY35Y92SImSYy7PWqGkc",
+          "scope": "The whole conjecture in stabilizer form. Truncating a negative lower bound at zero preserves this inequality.",
+          "source_statement": "For a finite matroid $M$ weighted in an abelian group $G$, let $S$ be its set of base weight sums and $H$ its full translation stabilizer. Is $|S|\\ge |H|(1-r(M)+\\sum_{Q\\in G/H}r(w^{-1}(Q)))$?"
+        },
+        "dependencies": "Matroid bases and rank, finite sums, additive quotients and cardinality.",
+        "domains": "All finite matroids including rank zero. The value group is any abelian group.",
+        "evidence": {
+          "audit_sha256": "9101b055043cf39dc6349c39d416b25f64002b42c5ed2b3587cc857e03598195",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d5791d0839b5f7504a6c048124635c5d1688d776dcf692b09722254675251e62"
+        },
+        "nonvacuity": "Two nonempty parallel classes give the ordinary sumset problem.",
+        "preparer": "site-publication-ba6616940ca14cc4df5be4841a34c71c43e70d14",
+        "reviewer": "site-review-L__xCPcU-YMePo-874FgiuCPY35Y92SImSYy7PWqGkc",
+        "source_sha256": "48ad3052e3736fc0917c8f0555d1c625a183790c2caa9ab63c57dc5c031c90f1",
+        "target_digest": "5db10ab52e08bbb2e18a58c48d27cdfca746b600d16a8b1e26083201797a1ece"
+      },
+      "source": {
+        "authors": [
+          "Alexander Schrijver",
+          "Paul D. Seymour"
+        ],
+        "locator": "Open Problem Garden, node 369, Conjecture, base weights",
+        "path": "README.md",
+        "prior_credit": "Alexander Schrijver and Paul D. Seymour proposed the nonzero-period alternative in Conjecture 4.2. DeVos, Goddyn and Mohar state the stabilizer form as Conjecture 1.13.",
+        "revision": "ba6616940ca14cc4df5be4841a34c71c43e70d14",
+        "sha256": "48ad3052e3736fc0917c8f0555d1c625a183790c2caa9ab63c57dc5c031c90f1"
+      },
+      "state": "ready",
+      "target_digest": "5db10ab52e08bbb2e18a58c48d27cdfca746b600d16a8b1e26083201797a1ece"
     }
   }
 }
